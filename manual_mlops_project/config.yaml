@@ -1,0 +1,70 @@
+# ==============================
+# Project Metadata
+# ==============================
+
+project_name: "Predictive_Maintenance_v1"
+author: "Aryan_Prasad"
+created_date: "2026-02-12"
+
+# ==============================
+# Data Configuration
+# ==============================
+
+data:
+  raw_path: "data/raw/ai4i2020.csv"
+  processed_dir: "data/processed/"
+  production_dir: "data/production/"
+  current_version: "v2"
+  train_split: 7000
+  test_split: 3000
+
+# ==============================
+# Feature Configuration
+# ==============================
+
+features:
+  categorical_columns: ["Type"]
+  numerical_columns:
+    - "Air temperature [K]"
+    - "Process temperature [K]"
+    - "Rotational speed [rpm]"
+    - "Torque [Nm]"
+    - "Tool wear [min]"
+  target_column: "Machine failure"
+  columns_to_drop:
+    - "UDI"
+    - "Product ID"
+    - "TWF"
+    - "HDF"
+    - "PWF"
+    - "OSF"
+    - "RNF"
+
+# ==============================
+# Model Configuration
+# ==============================
+
+model_params:
+  algorithm: "RandomForest"
+  n_estimators: 100
+  max_depth: 10
+  random_state: 42
+  class_weight: "balanced"
+
+# ==============================
+# Deployment Configuration
+# ==============================
+
+deployment:
+  port: 5000
+  host: "127.0.0.1"
+  threshold: 0.5
+
+# ==============================
+# Monitoring Configuration
+# ==============================
+
+monitoring:
+  error_threshold: 0.15
+  log_path: "deployment_log.csv"
+  production_log_path: "production_predictions.csv"

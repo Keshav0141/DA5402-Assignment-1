@@ -1,0 +1,21 @@
+{
+  "model_version": "v1",
+  "training_date": "2026-02-14 22:54:26.683199",
+  "algorithm": "RandomForest",
+  "hyperparameters": {
+    "algorithm": "RandomForest",
+    "n_estimators": 90,
+    "max_depth": 10,
+    "random_state": 42,
+    "class_weight": "balanced"
+  },
+  "data_version": "v1_train.csv",
+  "num_training_samples": 7000,
+  "git_commit_hash": "786b7229f1d1bc23e2c39674c1bbdf2767abd99a",
+  "metrics": {
+    "accuracy": 0.987,
+    "precision": 0.7619047619047619,
+    "recall": 0.9784172661870504,
+    "f1_score": 0.8566929133858268
+  }
+}

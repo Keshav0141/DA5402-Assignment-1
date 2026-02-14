@@ -1,0 +1,122 @@
+DATA VERSIONING MANIFEST
+Created: 2026-02-12 19:32:50.108898
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-12 19:32:50.107898
+Input: data\raw\ai4i2020.csv
+Output Train: data\processed\v1_train.csv
+Output Prod: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-12 19:37:05.183254
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v1_train.csv
+Production Output: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-12 19:59:16.724760
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-12 21:56:16.085210
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-12 23:50:12.631438
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:28:28.362245
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:52:59.111813
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 01:40:06.363490
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 21:56:22.905136
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 21:57:31.591670
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v1_train.csv
+Production Output: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:32:54.763684
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v1_train.csv
+Production Output: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:40:19.241271
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:41:59.538604
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:48:12.341971
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v1_train.csv
+Production Output: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:54:21.966455
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v1_train.csv
+Production Output: data\production\v1_production.csv
+Artifacts: v1_encoders.pkl, v1_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:55:25.986075
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 23:01:24.091285
+Input File: data\raw\ai4i2020.csv
+Train Output: data\processed\v2_train.csv
+Production Output: data\production\v2_production.csv
+Artifacts: v2_encoders.pkl, v2_scaler.pkl
+================================================================================

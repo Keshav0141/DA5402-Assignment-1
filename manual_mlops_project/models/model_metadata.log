@@ -1,0 +1,190 @@
+VERSION: v1
+Timestamp: 2026-02-12 19:40:06.060860
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: NOT_IN_GIT_REPO
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-12 19:41:07.564583
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 67b4faa00ec7b54a7e344917d1daa7821513e9a1
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-12 19:59:28.153089
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: ef13bc69118c8b81fec0ae1586408ea369dbd9a4
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-12 23:50:16.155642
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 00:06:42.156623
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 00:12:27.301310
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:28:32.079219
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:29:16.611071
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:51:23.659863
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-13 23:53:02.956830
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 01:40:09.368942
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 21:57:43.087178
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:34:27.696626
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:40:38.656308
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9870
+Precision: 0.7619
+Recall: 0.9784
+F1 Score: 0.8567
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:42:03.418963
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9870
+Precision: 0.7619
+Recall: 0.9784
+F1 Score: 0.8567
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:50:20.503371
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9870
+Precision: 0.7619
+Recall: 0.9784
+F1 Score: 0.8567
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v1
+Timestamp: 2026-02-14 22:54:26.683199
+Model File: v1_model.pkl
+Data Used: v1_train.csv
+Accuracy: 0.9870
+Precision: 0.7619
+Recall: 0.9784
+F1 Score: 0.8567
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 22:55:49.029162
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
+VERSION: v2
+Timestamp: 2026-02-14 23:01:27.475294
+Model File: v2_model.pkl
+Data Used: v2_train.csv
+Accuracy: 0.9871
+Precision: 0.7640
+Recall: 0.9784
+F1 Score: 0.8580
+Git Commit: 786b7229f1d1bc23e2c39674c1bbdf2767abd99a
+================================================================================
