@@ -58,6 +58,7 @@ manual_mlops_project/
 ├── deployment_log.csv
 ├── monitoring_results.json
 ├── production_predictions.csv
+├──Video Recording .md
 │
 ├── data/
 │   ├── raw/
