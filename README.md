@@ -3,6 +3,7 @@
 **Course:** DA5402 – Manual MLOps Challenge  
 **Student Name:** Aryan Prasad  
 **Roll No:** DA25M007
+
 **Date:** February 14, 2026  
 **Assignment:** A1 – The "Manual" MLOps Challenge
 
